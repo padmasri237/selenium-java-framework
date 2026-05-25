@@ -2,12 +2,12 @@
 <testng-results ignored="0" total="1" passed="0" failed="1" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-05-25T14:52:50 UTC" name="Surefire suite" finished-at="2026-05-25T14:52:51 UTC" duration-ms="1640">
+  <suite started-at="2026-05-25T15:39:44 UTC" name="AutomationSuite" finished-at="2026-05-25T15:39:46 UTC" duration-ms="1993">
     <groups>
     </groups>
-    <test started-at="2026-05-25T14:52:50 UTC" name="Surefire test" finished-at="2026-05-25T14:52:51 UTC" duration-ms="1640">
+    <test started-at="2026-05-25T15:39:44 UTC" name="LoginTests" finished-at="2026-05-25T15:39:46 UTC" duration-ms="1993">
       <class name="tests.EndToEndTest">
-        <test-method signature="LoginTest()[pri:0, instance:tests.EndToEndTest@491666ad]" started-at="2026-05-25T14:52:50 UTC" name="LoginTest" finished-at="2026-05-25T14:52:51 UTC" duration-ms="1590" status="FAIL">
+        <test-method signature="LoginTest()[pri:0, instance:tests.EndToEndTest@2f217633]" started-at="2026-05-25T15:39:44 UTC" name="LoginTest" finished-at="2026-05-25T15:39:46 UTC" duration-ms="1878" status="FAIL">
           <exception class="org.openqa.selenium.SessionNotCreatedException">
             <message>
               <![CDATA[Could not start a new session. Response code 500. Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause. 
@@ -38,7 +38,7 @@ at org.openqa.selenium.chrome.ChromeDriver.<init>(ChromeDriver.java:88)
 at org.openqa.selenium.chrome.ChromeDriver.<init>(ChromeDriver.java:83)
 at org.openqa.selenium.chrome.ChromeDriver.<init>(ChromeDriver.java:72)
 at base.BaseTest.setup(BaseTest.java:28)
-at tests.EndToEndTest.LoginTest(EndToEndTest.java:12)
+at tests.EndToEndTest.LoginTest(EndToEndTest.java:15)
 at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
 at java.base/java.lang.reflect.Method.invoke(Method.java:565)
 at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
@@ -62,10 +62,9 @@ at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
 at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
 at org.testng.TestNG.runSuites(TestNG.java:1112)
 at org.testng.TestNG.run(TestNG.java:1079)
-at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
-at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
-at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
-at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
 at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
 at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
 at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
@@ -77,6 +76,6 @@ at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
           </reporter-output>
         </test-method> <!-- LoginTest -->
       </class> <!-- tests.EndToEndTest -->
-    </test> <!-- Surefire test -->
-  </suite> <!-- Surefire suite -->
+    </test> <!-- LoginTests -->
+  </suite> <!-- AutomationSuite -->
 </testng-results>
